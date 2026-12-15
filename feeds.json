@@ -1,0 +1,34 @@
+{
+  "national": [
+    {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss"
+    },
+    {
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/section/india/feed/"
+    },
+    {
+      "name": "NDTV",
+      "url": "https://feeds.feedburner.com/ndtvnews-india-news"
+    }
+  ],
+  "international": [
+    {
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "The Hindu World",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss"
+    },
+    {
+      "name": "NPR World",
+      "url": "https://feeds.npr.org/1004/rss.xml"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    }
+  ]
+}

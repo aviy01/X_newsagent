@@ -1,0 +1,22 @@
+{
+  "posted": [
+    {
+      "url": "https://www.thehindu.com/news/national/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece",
+      "url_hash": "8a3be8e6a9b22631",
+      "title": "Supreme Court tells judges to avoid sweeping comments on religion, communities",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "8",
+      "sent_at": "2026-12-15T07:47:30.400532+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
+      "url_hash": "c34a393827007bb2",
+      "title": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
+      "source": "The Hindu World",
+      "category": "international",
+      "telegram_message_id": "9",
+      "sent_at": "2026-12-15T07:47:50.265535+00:00"
+    }
+  ]
+}
