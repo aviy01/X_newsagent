@@ -17,6 +17,24 @@
       "category": "international",
       "telegram_message_id": "9",
       "sent_at": "2026-12-15T07:47:50.265535+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+      "url_hash": "8037c6e999a1710d",
+      "title": "Bengal mine explosion LIVE updates: Death toll rises to 18 as rescue efforts continue; unease grows among families",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "13",
+      "sent_at": "2026-12-16T05:51:28.736357+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "url_hash": "751a9a2c623a52f9",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "14",
+      "sent_at": "2026-12-16T05:53:40.691306+00:00"
     }
   ]
 }
