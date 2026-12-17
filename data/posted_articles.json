@@ -35,6 +35,24 @@
       "category": "international",
       "telegram_message_id": "14",
       "sent_at": "2026-12-16T05:53:40.691306+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+      "url_hash": "5eaaee196711c83e",
+      "title": "Bengal mine explosion LIVE: Death toll jumps to 33 as 15 more bodies located; Mine manager Rakesh Garai arrested",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "15",
+      "sent_at": "2026-12-17T10:55:47.590040+00:00"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "url_hash": "8b9b61dacaeeaaa9",
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "source": "NPR World",
+      "category": "international",
+      "telegram_message_id": "16",
+      "sent_at": "2026-12-17T10:55:57.588371+00:00"
     }
   ]
 }
