@@ -71,6 +71,24 @@
       "category": "international",
       "telegram_message_id": "18",
       "sent_at": "2026-12-17T18:08:22.370006+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece",
+      "url_hash": "79172b27d5464379",
+      "title": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "19",
+      "sent_at": "2026-12-17T23:29:12.188435+00:00"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "url_hash": "cffbf96a70bff25b",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "source": "NPR World",
+      "category": "international",
+      "telegram_message_id": "20",
+      "sent_at": "2026-12-17T23:30:00.659799+00:00"
     }
   ]
 }
