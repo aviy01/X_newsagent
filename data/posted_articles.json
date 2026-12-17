@@ -53,6 +53,24 @@
       "category": "international",
       "telegram_message_id": "16",
       "sent_at": "2026-12-17T10:55:57.588371+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
+      "url_hash": "664e03d81f0d0fc9",
+      "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "17",
+      "sent_at": "2026-12-17T17:51:34.091940+00:00"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "url_hash": "3d6fd04ec25bfc75",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "source": "Al Jazeera",
+      "category": "international",
+      "telegram_message_id": "18",
+      "sent_at": "2026-12-17T18:08:22.370006+00:00"
     }
   ]
 }
