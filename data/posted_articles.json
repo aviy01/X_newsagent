@@ -107,6 +107,24 @@
       "category": "international",
       "telegram_message_id": "22",
       "sent_at": "2026-12-18T04:55:54.769618+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-halts-fresh-applications-on-its-portal/article71830127.ece",
+      "url_hash": "9add531ec9b24be3",
+      "title": "PM Surya Ghar pauses fresh applications as one-crore target is reached",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "23",
+      "sent_at": "2026-12-18T14:53:21.076331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "url_hash": "3040a44c85de53a0",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "24",
+      "sent_at": "2026-12-18T15:01:17.815916+00:00"
     }
   ]
 }
