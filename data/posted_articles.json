@@ -143,6 +143,24 @@
       "category": "international",
       "telegram_message_id": "27",
       "sent_at": "2026-12-19T04:47:57.104894+00:00"
+    },
+    {
+      "url": "https://www.ndtv.com/india-news/3-500-tourists-rescued-by-army-on-sikkims-old-silk-route-amid-snowfall-12487702",
+      "url_hash": "33c4e44ec6224cde",
+      "title": "3,500 Tourists Rescued By Army On Sikkim's Old Silk Route Amid Snowfall",
+      "source": "NDTV",
+      "category": "national",
+      "telegram_message_id": "28",
+      "sent_at": "2026-12-19T14:00:10.317943+00:00"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "url_hash": "6887224221f7e95d",
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "source": "Al Jazeera",
+      "category": "international",
+      "telegram_message_id": "29",
+      "sent_at": "2026-12-19T14:01:07.740502+00:00"
     }
   ]
 }
