@@ -179,6 +179,24 @@
       "category": "international",
       "telegram_message_id": "31",
       "sent_at": "2026-12-19T19:42:10.625894+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+      "url_hash": "937c80f0191b629e",
+      "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "32",
+      "sent_at": "2026-12-19T22:54:16.166330+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+      "url_hash": "a3648c5030cce6dc",
+      "title": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+      "source": "The Hindu World",
+      "category": "international",
+      "telegram_message_id": "33",
+      "sent_at": "2026-12-19T22:54:55.649587+00:00"
     }
   ]
 }
