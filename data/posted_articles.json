@@ -125,6 +125,24 @@
       "category": "international",
       "telegram_message_id": "24",
       "sent_at": "2026-12-18T15:01:17.815916+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+      "url_hash": "f235621169a0f6cf",
+      "title": "West Bengal mine explosion LIVE: 34 of 42 bodies recovered; rescue teams reach areas where more workers likely trapped",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "26",
+      "sent_at": "2026-12-19T04:47:01.209700+00:00"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+      "url_hash": "89a2befe7eb4b153",
+      "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+      "source": "Al Jazeera",
+      "category": "international",
+      "telegram_message_id": "27",
+      "sent_at": "2026-12-19T04:47:57.104894+00:00"
     }
   ]
 }
