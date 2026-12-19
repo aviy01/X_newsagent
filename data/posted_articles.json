@@ -161,6 +161,24 @@
       "category": "international",
       "telegram_message_id": "29",
       "sent_at": "2026-12-19T14:01:07.740502+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece",
+      "url_hash": "701f41b4b4095a16",
+      "title": "Army divers join Chinakuri search operation; toll remains at 42",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "30",
+      "sent_at": "2026-12-19T19:41:18.793903+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "url_hash": "d4d299a5fe2315f5",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "31",
+      "sent_at": "2026-12-19T19:42:10.625894+00:00"
     }
   ]
 }
