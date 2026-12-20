@@ -233,6 +233,24 @@
       "category": "international",
       "telegram_message_id": "37",
       "sent_at": "2026-12-20T19:55:36.165912+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
+      "url_hash": "93b1e6ab0b43b545",
+      "title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "38",
+      "sent_at": "2026-12-20T23:19:18.458712+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "url_hash": "c6dcc552771270a9",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "39",
+      "sent_at": "2026-12-20T23:20:22.761190+00:00"
     }
   ]
 }
