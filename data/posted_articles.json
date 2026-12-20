@@ -197,6 +197,24 @@
       "category": "international",
       "telegram_message_id": "33",
       "sent_at": "2026-12-19T22:54:55.649587+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/punjab/400-units-of-free-power-up-to-3100-for-women-among-congresss-five-poll-guarantees-in-punjab/article71837845.ece",
+      "url_hash": "338085ff6c82cfed",
+      "title": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "34",
+      "sent_at": "2026-12-20T14:16:07.738182+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+      "url_hash": "214e331378290a2f",
+      "title": "India hands over BRICS chairship to China",
+      "source": "The Hindu World",
+      "category": "international",
+      "telegram_message_id": "35",
+      "sent_at": "2026-12-20T14:17:27.167290+00:00"
     }
   ]
 }
