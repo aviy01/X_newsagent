@@ -215,6 +215,24 @@
       "category": "international",
       "telegram_message_id": "35",
       "sent_at": "2026-12-20T14:17:27.167290+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+      "url_hash": "60c78d5493a1fe36",
+      "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "36",
+      "sent_at": "2026-12-20T19:54:18.748983+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
+      "url_hash": "6bb515fcd86ed41a",
+      "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+      "source": "The Hindu World",
+      "category": "international",
+      "telegram_message_id": "37",
+      "sent_at": "2026-12-20T19:55:36.165912+00:00"
     }
   ]
 }
