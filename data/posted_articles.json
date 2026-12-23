@@ -251,6 +251,24 @@
       "category": "international",
       "telegram_message_id": "39",
       "sent_at": "2026-12-20T23:20:22.761190+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+      "url_hash": "6ec93cbd8832866c",
+      "title": "Parliament Winter Session Day 3 LIVE updates: Nirmala Sitharaman explains why additional funds are needed to ensure fertilizer supply",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "40",
+      "sent_at": "2026-12-23T11:22:22.815450+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "url_hash": "e5f89c675babe467",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "41",
+      "sent_at": "2026-12-23T11:23:07.773186+00:00"
     }
   ]
 }
