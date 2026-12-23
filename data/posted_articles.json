@@ -269,6 +269,24 @@
       "category": "international",
       "telegram_message_id": "41",
       "sent_at": "2026-12-23T11:23:07.773186+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+      "url_hash": "ad2799f8caa204f6",
+      "title": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "42",
+      "sent_at": "2026-12-23T18:54:22.553060+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "url_hash": "5600293d04d4c9aa",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "43",
+      "sent_at": "2026-12-23T18:55:06.346754+00:00"
     }
   ]
 }
