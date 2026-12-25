@@ -287,6 +287,24 @@
       "category": "international",
       "telegram_message_id": "43",
       "sent_at": "2026-12-23T18:55:06.346754+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-orders-state-wide-inspections-of-ivf-centres-over-illegal-egg-harvesting-racket-in-telangana/article71855835.ece",
+      "url_hash": "3c6eb605aa93f10d",
+      "title": "Karnataka orders State-wide inspections of IVF centres over illegal egg harvesting racket in Telangana",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "44",
+      "sent_at": "2026-12-25T11:27:40.091961+00:00"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "url_hash": "c5ca58721e913873",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "source": "NPR World",
+      "category": "international",
+      "telegram_message_id": "45",
+      "sent_at": "2026-12-25T11:29:30.973788+00:00"
     }
   ]
 }
