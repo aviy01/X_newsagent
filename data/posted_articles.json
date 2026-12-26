@@ -305,6 +305,24 @@
       "category": "international",
       "telegram_message_id": "45",
       "sent_at": "2026-12-25T11:29:30.973788+00:00"
+    },
+    {
+      "url": "https://www.ndtv.com/india-news/over-120-rajasthan-government-websites-shut-over-cyberattack-threat-12516289",
+      "url_hash": "9f055a666dae97ad",
+      "title": "Over 120 Rajasthan Government Websites Shut Over Cyberattack Threat",
+      "source": "NDTV",
+      "category": "national",
+      "telegram_message_id": "48",
+      "sent_at": "2026-12-26T20:01:52.933740+00:00"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "url_hash": "ecc68f4d5e7322d0",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "source": "Al Jazeera",
+      "category": "international",
+      "telegram_message_id": "49",
+      "sent_at": "2026-12-26T20:03:12.226447+00:00"
     }
   ]
 }
