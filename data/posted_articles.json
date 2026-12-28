@@ -323,6 +323,24 @@
       "category": "international",
       "telegram_message_id": "49",
       "sent_at": "2026-12-26T20:03:12.226447+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
+      "url_hash": "1de28b9b8cc489b2",
+      "title": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen in Sri Lankan courts",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "51",
+      "sent_at": "2026-12-28T05:48:23.179644+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece",
+      "url_hash": "61e7d05800cdf491",
+      "title": "Ukrainian drone strikes injure nine in southern Russia, officials say",
+      "source": "The Hindu World",
+      "category": "international",
+      "telegram_message_id": "52",
+      "sent_at": "2026-12-28T05:51:30.563090+00:00"
     }
   ]
 }
