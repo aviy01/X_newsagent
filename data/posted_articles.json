@@ -341,6 +341,24 @@
       "category": "international",
       "telegram_message_id": "52",
       "sent_at": "2026-12-28T05:51:30.563090+00:00"
+    },
+    {
+      "url": "https://www.ndtv.com/india-news/2-arrested-in-punjab-cop-murder-case-isi-linked-terror-module-busted-12523631",
+      "url_hash": "3e47e8e032ebebbd",
+      "title": "2 Arrested In Punjab Cop Murder Case, ISI-Linked Terror Module Busted",
+      "source": "NDTV",
+      "category": "national",
+      "telegram_message_id": "53",
+      "sent_at": "2026-12-28T18:52:21.234216+00:00"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "url_hash": "7784be18e368812e",
+      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+      "source": "Al Jazeera",
+      "category": "international",
+      "telegram_message_id": "54",
+      "sent_at": "2026-12-28T18:53:17.235183+00:00"
     }
   ]
 }
