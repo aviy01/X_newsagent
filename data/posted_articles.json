@@ -377,6 +377,24 @@
       "category": "international",
       "telegram_message_id": "56",
       "sent_at": "2026-12-29T02:55:48.859406+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
+      "url_hash": "672ea5c6809a2e58",
+      "title": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "58",
+      "sent_at": "2026-12-29T22:06:48.629940+00:00"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "url_hash": "0160d98cefe7fc7e",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "source": "Al Jazeera",
+      "category": "international",
+      "telegram_message_id": "59",
+      "sent_at": "2026-12-29T22:06:55.174874+00:00"
     }
   ]
 }
