@@ -413,6 +413,24 @@
       "category": "international",
       "telegram_message_id": "61",
       "sent_at": "2026-12-30T05:54:42.963559+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece",
+      "url_hash": "74a7f7ba01d181ff",
+      "title": "Death toll in avalanches in J&K, Ladakh touches 23, three others missing",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "62",
+      "sent_at": "2026-12-30T22:03:56.839392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "url_hash": "4ac98e53006750fd",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "63",
+      "sent_at": "2026-12-30T22:06:57.719423+00:00"
     }
   ]
 }
