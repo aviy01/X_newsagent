@@ -395,6 +395,24 @@
       "category": "international",
       "telegram_message_id": "59",
       "sent_at": "2026-12-29T22:06:55.174874+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece",
+      "url_hash": "a6bc00583b5a34aa",
+      "title": "Telangana Assembly adopts resolution against Centre's delimitation legislation",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "60",
+      "sent_at": "2026-12-30T05:54:00.657337+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "url_hash": "3451b9868d5dd89e",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "61",
+      "sent_at": "2026-12-30T05:54:42.963559+00:00"
     }
   ]
 }
