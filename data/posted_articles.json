@@ -431,6 +431,24 @@
       "category": "international",
       "telegram_message_id": "63",
       "sent_at": "2026-12-30T22:06:57.719423+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/tgt-pgt-row-rahul-accuses-uttar-pradesh-government-of-ruining-students-future-akhilesh-says-youth-disillusioned/article71875375.ece",
+      "url_hash": "6ad9e5782c560446",
+      "title": "TGT-PGT row: Rahul accuses Uttar Pradesh government of ruining students' future; Akhilesh says youth disillusioned",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "64",
+      "sent_at": "2026-12-31T05:53:56.158758+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "url_hash": "d67f178c42aef0d9",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "BBC News",
+      "category": "international",
+      "telegram_message_id": "65",
+      "sent_at": "2026-12-31T05:56:28.401238+00:00"
     }
   ]
 }
