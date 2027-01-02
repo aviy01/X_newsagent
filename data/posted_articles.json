@@ -467,6 +467,24 @@
       "category": "international",
       "telegram_message_id": "67",
       "sent_at": "2027-01-02T05:42:59.764199+00:00"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/kerala/recurring-bird-flu-outbreaks-in-keralam-call-for-targeted-approach-strengthening-of-one-health-platforms/article71883568.ece",
+      "url_hash": "28f5749183a57e7e",
+      "title": "Recurring bird flu outbreaks in Keralam call for targeted approach, strengthening of One Health platforms",
+      "source": "The Hindu",
+      "category": "national",
+      "telegram_message_id": "68",
+      "sent_at": "2027-01-02T15:14:47.841493+00:00"
+    },
+    {
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+      "url_hash": "7ba000b012d321cd",
+      "title": "Photos; See the aftermath of U.S.-Israel strikes",
+      "source": "NPR World",
+      "category": "international",
+      "telegram_message_id": "69",
+      "sent_at": "2027-01-02T15:14:56.218977+00:00"
     }
   ]
 }
